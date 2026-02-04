@@ -8,7 +8,7 @@ Free and open-source chess engine that adaptively adjusts to the opponent and ta
 # Documentation
 - [How to build](build_en)
 - [Use with GUI](gui_en)
-- [UCI commands](uci_en)
+- [Adaptive mode](adapt_en)
 
 
 <p align="center"><em>Magyar verzió</em></p>
@@ -19,7 +19,7 @@ Ingyenes és nyílt forráskódú sakkmotor, ami adaptívan alkalmazkodik az ell
 # Dokumentáció
 - [Hogyan kell buildelni](build_hu)
 - [Használat GUI-val](gui_hu)
-- [UCI parancsok](uci_hu)
+- [Adaptív mód](adapt_hu)
 
 
 
