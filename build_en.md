@@ -10,7 +10,5 @@ The Potatix ​​Engine is not compiled by default, so a Python interpreter is 
 4. Clone this repository with this command: `git clone https://github.com/Balx13/Potatix_Engine.git`
 5. Navigate to the cloned folder
 4. Install Pyinstaller and python-chess with this command: `python -m pip install pyinstaller chess`
-5. Run this command:
-* Linux/MacOS: `pyinstaller --onefile --name PotatixEngine --icon=logo/PotatixEngine_logo128px.png --add-data "scr:scr" scr/main.py`
-* Windows: `pyinstaller --onefile --name PotatixEngine --icon=logo/PotatixEngine_logo128px.png --add-data "scr;scr" scr/main.py`
+5. Run this command: `python -m PyInstaller PotatixEngine.spec`
 7. The build will appear in the *dist* folder!
