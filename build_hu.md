@@ -11,7 +11,5 @@ lépések a buildhez
 4. Klónozd ezt a  repository-t ezzel a paranccsal: `git clone https://github.com/Balx13/Potatix_Engine.git`
 5. Navigálj a klónozott mappába
 4. Telepítsd a  Pyinstaller -t és a python-chess -t ezzel a paranccsal: `python -m pip install pyinstaller chess`
-5. Futtasd ezt a parancsot:
-* Linux/MacOS: `pyinstaller --onefile --name PotatixEngine --icon=logo/PotatixEngine_logo128px.png --add-data "scr:scr" scr/main.py`
-* Windows: `pyinstaller --onefile --name PotatixEngine --icon=logo/PotatixEngine_logo128px.png --add-data "scr;scr" scr/main.py`
+5. Futtasd ezt a parancsot: `python -m PyInstaller PotatixEngine.spec`
 7. A build létrejön a  *dist* mappában!
